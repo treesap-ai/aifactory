@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StylePeek Privacy Policy — Local-First Chrome Extensions</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">LF</span><span>Local-First Extensions</span></a>
+      <nav class="top-nav">
+        <a href="../index.html">Extensions</a>
+        <a href="index.html">StylePeek</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">StylePeek</a> / Privacy Policy</div>
+    <article class="doc-card">
+      <span class="pill ok">Effective Date: 2026-12-24</span>
+      <h1>StylePeek Privacy Policy</h1>
+      <p class="lead">
+        StylePeek runs 100% locally in your Chrome browser. It never collects browsing history, webpage contents, stylesheets, or analytics.
+      </p>
+
+      <h2>1. Local-Only Operation</h2>
+      <p>
+        All CSS inspection, box-model overlay rendering, Tailwind class conversion, WCAG contrast calculation, and page design token extraction execute exclusively inside your browser on the active tab when you click the toolbar icon (<code>activeTab</code> + <code>scripting</code>).
+      </p>
+
+      <h2>2. Local Storage</h2>
+      <p>
+        <code>chrome.storage.local</code> is used solely on your device to save your optional Pro license activation state (license key, activation ID, and last check timestamp).
+      </p>
+
+      <h2>3. Optional Pro License Verification (Authentication Information)</h2>
+      <p>
+        Free users make zero external network requests. Only if you purchase StylePeek Pro ($19 one-time via Polar.sh) and enter a license key does the extension send your license key and Polar activation ID over HTTPS to <code>https://api.polar.sh/v1/customer-portal/license-keys/</code> solely to activate and weekly-validate your Pro license.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        For privacy inquiries, please contact the developer email listed on the StylePeek Chrome Web Store page.
+      </p>
+
+      <div class="callout">
+        <strong>한국어 요약:</strong> StylePeek은 CSS 검사·Tailwind 변환·WCAG 대비율·디자인 토큰 추출을 100% 브라우저 로컬에서만 처리하며 방문 기록이나 웹페이지 내용을 수집·전송하지 않습니다. 무료 사용자는 외부 네트워크 요청이 전혀 없으며, Pro($19 1회 결제) 라이선스 키를 직접 입력한 경우에만 인증 확인을 위해 Polar.sh(<code>api.polar.sh</code>)로 키와 활성화 ID만 암호화 전송합니다.
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>StylePeek &middot; Local-First Chrome Extensions</div>
+      <div><a href="index.html">Product Page</a> &middot; <a href="../privacy.html">All Policies</a></div>
+    </div>
+  </footer>
+</body>
+</html>

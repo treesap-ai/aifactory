@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Local-First Chrome Extensions — BindTabs, DuskPDF, TabVault, StylePeek, MarkStay, TypeStash</title>
+  <meta name="description" content="Privacy-first, 100% local Chrome extensions for PDF saving, dark PDF reading, tab session backup, CSS/Tailwind inspection, web highlighting, and text snippets. No accounts, no tracking, no subscriptions." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">LF</span>
+        <span>Local-First Extensions</span>
+      </a>
+      <nav class="top-nav">
+        <a class="active" href="index.html">Extensions</a>
+        <a href="privacy.html">Privacy Policies</a>
+        <a href="#pricing">Pricing &amp; Refunds</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="pill ok">100% Local · Zero Tracking · Minimal Permissions</span>
+      <h1>Small, sharp Chrome extensions that keep your data on your device.</h1>
+      <p class="lead">
+        Focused browser tools built to work entirely inside Chrome without user accounts, cloud uploads, analytics, or recurring subscriptions. Optional Pro upgrades are one-time purchases fulfilled via Polar.sh.
+      </p>
+      <div class="principles">
+        <div class="principle-card">
+          <strong>Runs 100% Locally</strong>
+          <span>Your web pages, PDFs, saved tabs, highlights, and snippets never leave your browser.</span>
+        </div>
+        <div class="principle-card">
+          <strong>Zero Network for Free Users</strong>
+          <span>Free editions make zero external requests. Optional Pro keys verify over HTTPS via Polar.sh only.</span>
+        </div>
+        <div class="principle-card">
+          <strong>Minimal Chrome Permissions</strong>
+          <span>No broad &ldquo;read all websites&rdquo; permission on install. Site access is requested only where you enable it.</span>
+        </div>
+        <div class="principle-card">
+          <strong>One-Time Pro, No Subscription</strong>
+          <span>Generous free tier on every extension; optional Pro unlocks power features with a single payment.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="extensions">
+      <h2>Extensions</h2>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>BindTabs</h3>
+              <p>Save Tabs &amp; Web Pages as One PDF</p>
+            </div>
+            <span class="price-tag">Free / Pro $12</span>
+          </div>
+          <p>
+            Combine your current page, selected open tabs, or a list of URLs into a single locally generated PDF with selectable text and clickable bookmarks.
+          </p>
+          <ul class="feature-list">
+            <li>Uses Chrome&rsquo;s native local print engine (<code>Page.printToPDF</code>)</li>
+            <li>Preserves links, selectable text, and per-page PDF outline bookmarks</li>
+            <li>Free: current page unlimited, combine up to 3 tabs/URLs (all paper &amp; layout options included) &middot; Pro: unlimited tabs &amp; links</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn primary" href="bindtabs/index.html">Product Details</a>
+            <a class="btn" href="bindtabs/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>DuskPDF</h3>
+              <p>Dark Mode for Chrome&rsquo;s PDF Viewer</p>
+            </div>
+            <span class="price-tag">Free / Pro $5</span>
+          </div>
+          <p>
+            Read PDFs comfortably in Dark, Black, Sepia, or Gray right inside Chrome&rsquo;s built-in PDF viewer while keeping natural hues and crisp text.
+          </p>
+          <ul class="feature-list">
+            <li>Lightweight visual filter — never reads, parses, or uploads your PDF files</li>
+            <li>180&deg; hue compensation keeps red highlights &amp; diagrams natural</li>
+            <li>Free: unlimited single-PDF toggle, 4 themes, 3 Always-On sites · Pro: unlimited sites</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn primary" href="duskpdf/index.html">Product Details</a>
+            <a class="btn" href="duskpdf/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>TabVault</h3>
+              <p>Local Tab Session Manager &amp; Backup</p>
+            </div>
+            <span class="price-tag">Free / Pro $9</span>
+          </div>
+          <p>
+            Save, search, restore, and deduplicate your Chrome tabs locally — keeping pinned tabs intact and exporting full JSON or HTML backups anytime.
+          </p>
+          <ul class="feature-list">
+            <li>1-click session save, Save &amp; Close, exact-URL duplicate cleaner, Markdown copy</li>
+            <li>Instant search across saved sessions, tab titles, and URLs</li>
+            <li>Free: up to 5 sessions · Pro: unlimited sessions, hourly/daily auto snapshots, JSON/HTML export &amp; import</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn primary" href="tabvault/index.html">Product Details</a>
+            <a class="btn" href="tabvault/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>StylePeek</h3>
+              <p>CSS, Tailwind &amp; Design Token Inspector</p>
+            </div>
+            <span class="price-tag">Free / Pro $19</span>
+          </div>
+          <p>
+            Inspect clean CSS, box models, WCAG contrast, Tailwind classes, and full page design tokens on hover — 100% locally with zero tracking.
+          </p>
+          <ul class="feature-list">
+            <li>Live Shadow-DOM hover inspector with margin/padding/content box overlays</li>
+            <li>Instant CSS &rarr; Tailwind CSS converter &amp; live WCAG 2.1 contrast grading (Pro)</li>
+            <li>Export page colors, fonts &amp; inline SVGs as CSS <code>:root</code>, JSON, or Tailwind config</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn primary" href="stylepeek/index.html">Product Details</a>
+            <a class="btn" href="stylepeek/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>MarkStay</h3>
+              <p>Web Highlighter &amp; Notes</p>
+            </div>
+            <span class="price-tag">Free / Pro $15</span>
+          </div>
+          <p>
+            Highlight text on any web page in 4 colors, add notes, and find it all again later — stored only on your computer.
+          </p>
+          <ul class="feature-list">
+            <li>Color bar, right-click menu, or keyboard shortcut; highlights come back when you return</li>
+            <li>One searchable library, with free backup &amp; restore</li>
+            <li>Free: up to 20 pages &middot; Pro: unlimited pages, export everything to Markdown or CSV</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn primary" href="markstay/index.html">Product Details</a>
+            <a class="btn" href="markstay/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h3>TypeStash</h3>
+              <p>Text Expander &amp; Snippets</p>
+            </div>
+            <span class="price-tag">Free / Pro $15</span>
+          </div>
+          <p>
+            Type a short code like <code>/sig</code>, press Space, and get the full text. Your snippets are stored only on your computer.
+          </p>
+          <ul class="feature-list">
+            <li>Works as you type, or from the popup without access to all sites</li>
+            <li>Dates, cursor position, backup, and CSV import</li>
+            <li>Free: 20 snippets &middot; Pro: unlimited snippets and fill-in blanks</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn primary" href="typestash/index.html">Product Details</a>
+            <a class="btn" href="typestash/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="pricing">
+      <div class="doc-card" style="margin:0;">
+        <h2>Pricing, Licensing &amp; Refunds</h2>
+        <p>
+          Every extension offers a permanent free tier with no account required. Optional Pro upgrades are <strong>one-time purchases</strong> (no recurring subscriptions) processed by <strong>Polar.sh</strong> as Merchant of Record.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Extension</th>
+              <th>Free Tier</th>
+              <th>Pro Upgrade (One-Time)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>BindTabs</strong></td>
+              <td>Current page unlimited, combine up to 3 tabs/URLs (includes paper size, orientation, background &amp; footer options)</td>
+              <td>$12 — Combine any number of tabs and URLs into one PDF</td>
+            </tr>
+            <tr>
+              <td><strong>DuskPDF</strong></td>
+              <td>Unlimited single-PDF dark mode, all 4 themes, up to 3 Always-On sites</td>
+              <td>$5 — Unlimited Always-On sites + every PDF on the web</td>
+            </tr>
+            <tr>
+              <td><strong>TabVault</strong></td>
+              <td>Up to 5 saved sessions, search, restore, duplicate cleaner, Markdown copy</td>
+              <td>$9 — Unlimited sessions, hourly/daily auto local snapshots, JSON/HTML export &amp; import</td>
+            </tr>
+            <tr>
+              <td><strong>StylePeek</strong></td>
+              <td>Live hover CSS inspector, box model, clean CSS copy, top 6 colors &amp; fonts</td>
+              <td>$19 — Tailwind CSS converter, full Design Tokens export (CSS/JSON/Tailwind), WCAG contrast &amp; inline SVG extractor</td>
+            </tr>
+            <tr>
+              <td><strong>MarkStay</strong></td>
+              <td>Up to 20 pages with any number of highlights, notes, search, Markdown copy of a page, backup &amp; restore</td>
+              <td>$15 — Unlimited pages, export of the whole library to Markdown or CSV</td>
+            </tr>
+            <tr>
+              <td><strong>TypeStash</strong></td>
+              <td>20 snippets, dates, cursor position, search, backup, CSV import</td>
+              <td>$15 — Unlimited snippets and fill-in blanks</td>
+            </tr>
+          </tbody>
+        </table>
+        <p id="support" style="margin-top:16px;">
+          <strong>Support &amp; Refunds:</strong> If a Pro license does not work as expected on your browser, please contact the developer support email listed on the extension&rsquo;s Chrome Web Store listing or reach out via your Polar receipt within 14 days for assistance or a refund.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Local-First Chrome Extensions &middot; All processing runs locally in Chrome.</div>
+      <div>
+        <a href="privacy.html">All Privacy Policies</a> &middot;
+        <a href="bindtabs/privacy.html">BindTabs</a> &middot;
+        <a href="duskpdf/privacy.html">DuskPDF</a> &middot;
+        <a href="tabvault/privacy.html">TabVault</a> &middot;
+        <a href="stylepeek/privacy.html">StylePeek</a> &middot;
+        <a href="markstay/privacy.html">MarkStay</a> &middot;
+        <a href="typestash/privacy.html">TypeStash</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
