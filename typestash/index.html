@@ -1,64 +1,85 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>TypeStash — Text Expander &amp; Snippets</title>
-  <link rel="stylesheet" href="../style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>TypeStash: Text expander and snippets for Chrome</title>
+  <meta name="description" content="Type a code. Get the whole text. Write /sig, press Space, and your signature is there. Your snippets stay on your computer. Free for 20 snippets, Pro is $15 once.">
+  <link rel="canonical" href="https://treesap-ai.github.io/aifactory/typestash/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://treesap-ai.github.io/aifactory/typestash/">
+  <meta property="og:title" content="TypeStash: Text expander and snippets for Chrome">
+  <meta property="og:description" content="Type a code. Get the whole text. Write /sig, press Space, and your signature is there. Your snippets stay on your computer. Free for 20 snippets, Pro is $15 once.">
+  <meta property="og:image" content="https://treesap-ai.github.io/aifactory/img/og-typestash.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html"><span class="brand-mark">LF</span><span>Local-First Extensions</span></a>
-      <nav class="top-nav">
-        <a href="../index.html">Extensions</a>
-        <a href="privacy.html">Privacy Policy</a>
+    <div class="container">
+      <a class="brand" href="../index.html"><img src="../favicon.svg" alt="" width="28" height="28">Local-First Extensions</a>
+      <nav aria-label="Main">
+        <a href="../index.html#extensions">Extensions</a>
+        <a href="../index.html#pricing">Pricing</a>
+        <a href="../index.html#support">Support</a>
       </nav>
     </div>
   </header>
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / TypeStash</nav>
+      <article class="panel solo typestash" style="--c:#4338ca">
+        <div class="panel-text">
+          <p class="name"><img src="../img/icon-typestash.png" alt="" width="40" height="40">TypeStash</p>
+          <h1>Type a code. Get the whole text.</h1>
+          <p>Write <code>/sig</code>, press Space, and your signature is there. Your snippets stay on your computer.</p>
+          <p class="soon">Not in the Chrome Web Store yet</p>
+          <p class="terms">Free for 20 snippets. Pro will be $15 once.</p>
+        </div>
+        <div class="panel-shot"><picture><source media="(max-width: 640px)" srcset="../img/typestash-s.webp" width="360" height="459"><img src="../img/typestash.webp" width="1160" height="538" alt="A message written with snippets, next to the TypeStash popup listing the codes /sig, /ship, /thanks and /meet"></picture></div>
+      </article>
+    </div>
 
-  <main class="container">
-    <div class="breadcrumb"><a href="../index.html">Home</a> / TypeStash</div>
-    <article class="doc-card">
-      <span class="pill">Chrome Extension · Free / Pro $15 One-Time</span>
-      <h1>TypeStash — Text Expander &amp; Snippets</h1>
-      <p class="lead">
-        Type a short code like <code>/sig</code>, press Space, and get the full text. Your snippets stay on your computer. No account, no subscription.
-      </p>
+    <section class="container block split">
+      <h2>What it does</h2>
+      <dl>
+        <div><dt>Works as you type</dt><dd>Turn on “Expand codes as I type” to use your codes in text fields on any site.</dd></div>
+        <div><dt>Or pick from a list</dt><dd>Press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> and search, without giving access to all sites.</dd></div>
+        <div><dt>Dates and cursor</dt><dd>Use <code>{date}</code>, <code>{date+7}</code>, <code>{time}</code> and <code>{cursor}</code> in your text.</dd></div>
+      </dl>
+    </section>
 
-      <h2>Key Features</h2>
-      <ul class="feature-list">
-        <li><strong>Codes as You Type:</strong> Turn on &ldquo;Expand codes as I type&rdquo; and your codes work in text fields on any site.</li>
-        <li><strong>Or Pick One:</strong> Press <code>Alt+Shift+S</code>, search, and insert a snippet without giving access to all sites.</li>
-        <li><strong>Dates and Cursor:</strong> Use <code>{date}</code>, <code>{date+7}</code>, <code>{time}</code>, and <code>{cursor}</code> in your text.</li>
-        <li><strong>Fill-in Blanks (Pro):</strong> <code>{ask:Name}</code> asks for a name each time and puts it everywhere it belongs.</li>
-        <li><strong>Free Backup and Import:</strong> Save a backup, or bring snippets from a CSV file.</li>
-      </ul>
-
-      <h2>Free vs. Pro</h2>
-      <ul>
-        <li><strong>Free:</strong> 20 snippets, dates, time, cursor position, search, backup, CSV import.</li>
-        <li><strong>Pro ($15 one-time, no subscription):</strong> Unlimited snippets and fill-in blanks.</li>
-      </ul>
-
-      <h2>Notes &amp; Limitations</h2>
-      <ul>
-        <li>Inserts plain text only, without bold, links, or images.</li>
-        <li>Does not work in Google Docs, password fields, PDFs, or Chrome&rsquo;s own pages.</li>
-        <li>There is no sync between devices. Use the backup file to move to another computer.</li>
-      </ul>
-
-      <div class="card-actions" style="margin-top:24px;">
-        <a class="btn primary" href="privacy.html">Read TypeStash Privacy Policy</a>
-        <a class="btn" href="../index.html">All Extensions</a>
+    <section class="container block split">
+      <h2>Free and Pro</h2>
+      <div class="plans">
+        <div><h3>Free</h3><ul><li>20 snippets</li><li>Dates, time and cursor position</li><li>Search, backup and CSV import</li></ul></div>
+        <div><h3>Pro, $15 once</h3><p class="muted">Everything in Free, plus:</p><ul><li>Unlimited snippets</li><li>Blanks to fill in: <code>{ask:Name}</code> asks each time and fills every place</li></ul></div>
       </div>
-    </article>
-  </main>
+    </section>
 
+    <section class="container block split">
+      <h2>Good to know</h2>
+      <div><ul><li>It inserts plain text, without bold, links or images.</li><li>It does not work in Google Docs, password fields, PDFs or Chrome’s own pages.</li><li>There is no sync. Use the backup file to move to another computer.</li></ul>
+        <p><a href="privacy.html">TypeStash privacy policy</a></p>
+        <p>Available now: <a href="../markstay/index.html">MarkStay</a> and <a href="../tabvault/index.html">TabVault</a>.</p>
+      </div>
+    </section>
+  </main>
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>TypeStash &middot; Local-First Chrome Extensions</div>
-      <div><a href="privacy.html">Privacy Policy</a> &middot; <a href="../index.html">Home</a></div>
+    <div class="container">
+      <p>Local-First Extensions. No accounts, no tracking.</p>
+      <nav aria-label="Footer">
+        <a href="../markstay/index.html">MarkStay</a>
+        <a href="../tabvault/index.html">TabVault</a>
+        <a href="../bindtabs/index.html">BindTabs</a>
+        <a href="../duskpdf/index.html">DuskPDF</a>
+        <a href="../typestash/index.html">TypeStash</a>
+        <a href="../stylepeek/index.html">StylePeek</a>
+        <a href="../privacy.html">Privacy policies</a>
+      </nav>
     </div>
   </footer>
 </body>

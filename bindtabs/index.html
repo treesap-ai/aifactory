@@ -1,62 +1,85 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>BindTabs — Save Tabs &amp; Web Pages as One PDF</title>
-  <link rel="stylesheet" href="../style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>BindTabs: Save tabs and web pages as one PDF for Chrome</title>
+  <meta name="description" content="Many tabs, one PDF. Combine open tabs or a list of links into one PDF with bookmarks and selectable text. Free for 3 pages at a time, Pro is $12 once.">
+  <link rel="canonical" href="https://treesap-ai.github.io/aifactory/bindtabs/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://treesap-ai.github.io/aifactory/bindtabs/">
+  <meta property="og:title" content="BindTabs: Save tabs and web pages as one PDF for Chrome">
+  <meta property="og:description" content="Many tabs, one PDF. Combine open tabs or a list of links into one PDF with bookmarks and selectable text. Free for 3 pages at a time, Pro is $12 once.">
+  <meta property="og:image" content="https://treesap-ai.github.io/aifactory/img/og-bindtabs.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html"><span class="brand-mark">LF</span><span>Local-First Extensions</span></a>
-      <nav class="top-nav">
-        <a href="../index.html">Extensions</a>
-        <a href="privacy.html">Privacy Policy</a>
+    <div class="container">
+      <a class="brand" href="../index.html"><img src="../favicon.svg" alt="" width="28" height="28">Local-First Extensions</a>
+      <nav aria-label="Main">
+        <a href="../index.html#extensions">Extensions</a>
+        <a href="../index.html#pricing">Pricing</a>
+        <a href="../index.html#support">Support</a>
       </nav>
     </div>
   </header>
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / BindTabs</nav>
+      <article class="panel solo bindtabs" style="--c:#5b3cc4">
+        <div class="panel-text">
+          <p class="name"><img src="../img/icon-bindtabs.png" alt="" width="40" height="40">BindTabs</p>
+          <h1>Many tabs, one PDF.</h1>
+          <p>Combine open tabs or a list of links into one PDF with bookmarks and selectable text.</p>
+          <p class="soon">Not in the Chrome Web Store yet</p>
+          <p class="terms">Free for 3 pages at a time. Pro will be $12 once.</p>
+        </div>
+        <div class="panel-shot"><picture><source media="(max-width: 640px)" srcset="../img/bindtabs-s.webp" width="360" height="470"><img src="../img/bindtabs.webp" width="1160" height="538" alt="A web page next to the BindTabs popup with three tabs ticked and a Combine button"></picture></div>
+      </article>
+    </div>
 
-  <main class="container">
-    <div class="breadcrumb"><a href="../index.html">Home</a> / BindTabs</div>
-    <article class="doc-card">
-      <span class="pill">Chrome Extension · Free / Pro $12 One-Time</span>
-      <h1>BindTabs — Save Tabs &amp; Web Pages as One PDF</h1>
-      <p class="lead">
-        Combine your current page, selected open tabs, or a list of URLs into a single locally generated PDF with selectable text, clickable links, and PDF outline bookmarks.
-      </p>
+    <section class="container block split">
+      <h2>What it does</h2>
+      <dl>
+        <div><dt>Sharp, selectable text</dt><dd>Chrome’s own print engine makes the PDF on your computer. Links keep working.</dd></div>
+        <div><dt>Bookmarks for every page</dt><dd>Each page you add becomes an entry in the PDF outline.</dd></div>
+        <div><dt>Tabs or links</dt><dd>Save the current page, tick open tabs, or paste a list of addresses.</dd></div>
+      </dl>
+    </section>
 
-      <h2>Key Features</h2>
-      <ul class="feature-list">
-        <li><strong>True Vector PDF Output:</strong> Uses Chrome&rsquo;s native <code>Page.printToPDF</code> engine locally so text stays sharp and selectable.</li>
-        <li><strong>Automatic Bookmarks:</strong> Each saved page is added to the merged PDF outline for instant navigation.</li>
-        <li><strong>Flexible Sources:</strong> Export the active tab, pick open tabs from the current window, or paste a list of URLs.</li>
-        <li><strong>100% Local Processing:</strong> No webpage content or PDF files are ever uploaded to a server.</li>
-      </ul>
-
-      <h2>Free vs. Pro</h2>
-      <ul>
-        <li><strong>Free:</strong> Save the current page unlimited times, combine up to 3 tabs or URLs into one PDF with bookmarks, and use all print controls (paper size, orientation, background graphics, and header/footer).</li>
-        <li><strong>Pro ($12 one-time, no subscription):</strong> Combine any number of tabs and URLs into one PDF.</li>
-      </ul>
-
-      <h2>Known Limitations</h2>
-      <ul>
-        <li>Chrome displays a brief &ldquo;BindTabs started debugging this browser&rdquo; banner while printing locally (Chrome&rsquo;s built-in <code>debugger</code> notice).</li>
-        <li>Chrome internal pages (<code>chrome://</code>) and Web Store pages cannot be printed by Chrome.</li>
-      </ul>
-
-      <div class="card-actions" style="margin-top:24px;">
-        <a class="btn primary" href="privacy.html">Read BindTabs Privacy Policy</a>
-        <a class="btn" href="../index.html">All Extensions</a>
+    <section class="container block split">
+      <h2>Free and Pro</h2>
+      <div class="plans">
+        <div><h3>Free</h3><ul><li>Save the current page, no limit</li><li>Combine up to 3 tabs or links</li><li>All paper size, orientation, background and footer options</li></ul></div>
+        <div><h3>Pro, $12 once</h3><p class="muted">Everything in Free, plus:</p><ul><li>Combine any number of tabs and links</li></ul></div>
       </div>
-    </article>
-  </main>
+    </section>
 
+    <section class="container block split">
+      <h2>Good to know</h2>
+      <div><ul><li>Chrome shows a “started debugging this browser” bar while the PDF is made. It goes away when it is done.</li><li>Chrome’s own pages and the Web Store cannot be printed.</li></ul>
+        <p><a href="privacy.html">BindTabs privacy policy</a></p>
+        <p>Available now: <a href="../markstay/index.html">MarkStay</a> and <a href="../tabvault/index.html">TabVault</a>.</p>
+      </div>
+    </section>
+  </main>
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>BindTabs · Local-First Chrome Extensions</div>
-      <div><a href="privacy.html">Privacy Policy</a> &middot; <a href="../index.html">Home</a></div>
+    <div class="container">
+      <p>Local-First Extensions. No accounts, no tracking.</p>
+      <nav aria-label="Footer">
+        <a href="../markstay/index.html">MarkStay</a>
+        <a href="../tabvault/index.html">TabVault</a>
+        <a href="../bindtabs/index.html">BindTabs</a>
+        <a href="../duskpdf/index.html">DuskPDF</a>
+        <a href="../typestash/index.html">TypeStash</a>
+        <a href="../stylepeek/index.html">StylePeek</a>
+        <a href="../privacy.html">Privacy policies</a>
+      </nav>
     </div>
   </footer>
 </body>

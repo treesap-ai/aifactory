@@ -1,64 +1,86 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>StylePeek — Instant CSS, Tailwind &amp; Design Token Inspector</title>
-  <link rel="stylesheet" href="../style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>StylePeek: CSS, Tailwind and design token inspector for Chrome</title>
+  <meta name="description" content="Point at anything. Read its CSS. See clean CSS, box model, fonts and colors on hover, without opening DevTools. Free CSS inspector, Pro is $19 once.">
+  <link rel="canonical" href="https://treesap-ai.github.io/aifactory/stylepeek/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://treesap-ai.github.io/aifactory/stylepeek/">
+  <meta property="og:title" content="StylePeek: CSS, Tailwind and design token inspector for Chrome">
+  <meta property="og:description" content="Point at anything. Read its CSS. See clean CSS, box model, fonts and colors on hover, without opening DevTools. Free CSS inspector, Pro is $19 once.">
+  <meta property="og:image" content="https://treesap-ai.github.io/aifactory/img/og-stylepeek.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html"><span class="brand-mark">LF</span><span>Local-First Extensions</span></a>
-      <nav class="top-nav">
-        <a href="../index.html">Extensions</a>
-        <a href="privacy.html">Privacy Policy</a>
+    <div class="container">
+      <a class="brand" href="../index.html"><img src="../favicon.svg" alt="" width="28" height="28">Local-First Extensions</a>
+      <nav aria-label="Main">
+        <a href="../index.html#extensions">Extensions</a>
+        <a href="../index.html#pricing">Pricing</a>
+        <a href="../index.html#support">Support</a>
       </nav>
     </div>
   </header>
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / StylePeek</nav>
+      <article class="panel solo stylepeek" style="--c:#111c33">
+        <div class="panel-text">
+          <p class="name"><img src="../img/icon-stylepeek.png" alt="" width="40" height="40">StylePeek</p>
+          <h1>Point at anything. Read its CSS.</h1>
+          <p>See clean CSS, box model, fonts and colors on hover, without opening DevTools.</p>
+          <p class="soon">Not in the Chrome Web Store yet</p>
+          <p class="terms">Free CSS inspector. Pro will be $19 once.</p>
+        </div>
+        <div class="panel-shot"><picture><source media="(max-width: 640px)" srcset="../img/stylepeek-s.webp" width="338" height="346"><img src="../img/stylepeek.webp" width="1118" height="573" alt="The StylePeek panel over a web page, showing the CSS of a button"></picture></div>
+      </article>
+    </div>
 
-  <main class="container">
-    <div class="breadcrumb"><a href="../index.html">Home</a> / StylePeek</div>
-    <article class="doc-card">
-      <span class="pill">Chrome Extension · Free / Pro $19 One-Time</span>
-      <h1>StylePeek — Instant CSS, Tailwind &amp; Design Token Inspector</h1>
-      <p class="lead">
-        Inspect computed CSS, box models, typography, WCAG contrast, and page design tokens on hover — 100% locally in Chrome without opening DevTools, creating accounts, or paying recurring subscriptions.
-      </p>
+    <section class="container block split">
+      <h2>What it does</h2>
+      <dl>
+        <div><dt>Clean CSS on hover</dt><dd>Browser defaults are left out. Click or press Space to pin, then copy.</dd></div>
+        <div><dt>Tailwind classes (Pro)</dt><dd>Layout, spacing, type and colors become utility classes you can paste.</dd></div>
+        <div><dt>Design tokens (Pro)</dt><dd>Export a page’s colors, fonts and radii as CSS variables, JSON or a Tailwind config.</dd></div>
+        <div><dt>Contrast check (Pro)</dt><dd>See the WCAG 2.1 ratio with AA and AAA results.</dd></div>
+      </dl>
+    </section>
 
-      <h2>Key Features</h2>
-      <ul class="feature-list">
-        <li><strong>Live Shadow-DOM Inspector:</strong> Hover any element for instant selector, exact dimensions, Margin/Padding/Content overlays, and clean CSS with browser defaults stripped.</li>
-        <li><strong>Instant CSS &rarr; Tailwind Converter (Pro):</strong> Maps computed layout, spacing, typography, colors, borders, and radius into copy-ready Tailwind CSS utility classes.</li>
-        <li><strong>Full Page Design Tokens (Pro):</strong> Scan colors, fonts, border radii, and sanitized inline SVGs; export as CSS <code>:root</code> variables, W3C JSON, or <code>tailwind.config.js</code>.</li>
-        <li><strong>Live WCAG 2.1 Contrast Grading (Pro):</strong> Composites translucent backgrounds and reports exact contrast ratios with AA/AAA pass badges.</li>
-        <li><strong>Minimal Permissions:</strong> Uses only <code>activeTab</code>, <code>scripting</code>, and <code>storage</code> — runs only on the tab you inspect.</li>
-      </ul>
-
-      <h2>Free vs. Pro</h2>
-      <ul>
-        <li><strong>Free:</strong> Live hover CSS inspector, box model overlay, click/Space pin, keyboard DOM walk, clean CSS 1-click copy, top 6 page colors &amp; fonts preview.</li>
-        <li><strong>Pro ($19 one-time, no subscription):</strong> Full Tailwind CSS converter &amp; copy, complete Design Tokens export (CSS :root, JSON, Tailwind config), live WCAG 2.1 contrast grading, unlimited colors, and inline SVG copy/download.</li>
-      </ul>
-
-      <h2>Notes &amp; Limitations</h2>
-      <ul>
-        <li>Chrome internal pages (<code>chrome://</code>), Chrome Web Store pages, and cross-origin <code>&lt;iframe&gt;</code> frames cannot be inspected due to Chrome security policies.</li>
-        <li>Shows rendered computed styles (<code>getComputedStyle</code>), which may differ from original authored Sass/CSS source variables.</li>
-        <li>Element <code>width</code> and <code>height</code> are shown but not copied, and the font family is not part of the Tailwind classes. Positioned elements get all four offsets as currently rendered.</li>
-      </ul>
-
-      <div class="card-actions" style="margin-top:24px;">
-        <a class="btn primary" href="privacy.html">Read StylePeek Privacy Policy</a>
-        <a class="btn" href="../index.html">All Extensions</a>
+    <section class="container block split">
+      <h2>Free and Pro</h2>
+      <div class="plans">
+        <div><h3>Free</h3><ul><li>CSS inspector with box model</li><li>Copy clean CSS</li><li>Keyboard navigation</li><li>Top 6 page colors and fonts</li></ul></div>
+        <div><h3>Pro, $19 once</h3><p class="muted">Everything in Free, plus:</p><ul><li>Tailwind converter</li><li>Full design token export</li><li>Contrast check</li><li>Unlimited colors, SVG copy and download</li></ul></div>
       </div>
-    </article>
-  </main>
+    </section>
 
+    <section class="container block split">
+      <h2>Good to know</h2>
+      <div><ul><li>Chrome’s own pages, the Web Store and frames from other sites cannot be inspected.</li><li>It shows computed styles, which can differ from the original source.</li><li>Width and height are shown but not copied, and the font family is not part of the Tailwind classes.</li></ul>
+        <p><a href="privacy.html">StylePeek privacy policy</a></p>
+        <p>Available now: <a href="../markstay/index.html">MarkStay</a> and <a href="../tabvault/index.html">TabVault</a>.</p>
+      </div>
+    </section>
+  </main>
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>StylePeek &middot; Local-First Chrome Extensions</div>
-      <div><a href="privacy.html">Privacy Policy</a> &middot; <a href="../index.html">Home</a></div>
+    <div class="container">
+      <p>Local-First Extensions. No accounts, no tracking.</p>
+      <nav aria-label="Footer">
+        <a href="../markstay/index.html">MarkStay</a>
+        <a href="../tabvault/index.html">TabVault</a>
+        <a href="../bindtabs/index.html">BindTabs</a>
+        <a href="../duskpdf/index.html">DuskPDF</a>
+        <a href="../typestash/index.html">TypeStash</a>
+        <a href="../stylepeek/index.html">StylePeek</a>
+        <a href="../privacy.html">Privacy policies</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -1,69 +1,87 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>TabVault — Local Tab Session Manager &amp; Backup</title>
-  <link rel="stylesheet" href="../style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>TabVault: Tab session manager and backup for Chrome</title>
+  <meta name="description" content="Save your tabs. Close them. Get them back. Keep a whole window as a session and reopen it when you need it, pinned tabs included. Free for 5 sessions, Pro is $9 once.">
+  <link rel="canonical" href="https://treesap-ai.github.io/aifactory/tabvault/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://treesap-ai.github.io/aifactory/tabvault/">
+  <meta property="og:title" content="TabVault: Tab session manager and backup for Chrome">
+  <meta property="og:description" content="Save your tabs. Close them. Get them back. Keep a whole window as a session and reopen it when you need it, pinned tabs included. Free for 5 sessions, Pro is $9 once.">
+  <meta property="og:image" content="https://treesap-ai.github.io/aifactory/img/og-tabvault.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TabVault","description":"Keep a whole window as a session and reopen it when you need it, pinned tabs included.","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","url":"https://treesap-ai.github.io/aifactory/tabvault/","image":"https://treesap-ai.github.io/aifactory/img/icon-tabvault.png","offers":[{"@type":"Offer","name":"Free","price":0,"priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":9,"priceCurrency":"USD"}]}</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html"><span class="brand-mark">LF</span><span>Local-First Extensions</span></a>
-      <nav class="top-nav">
-        <a href="../index.html">Extensions</a>
-        <a href="privacy.html">Privacy Policy</a>
+    <div class="container">
+      <a class="brand" href="../index.html"><img src="../favicon.svg" alt="" width="28" height="28">Local-First Extensions</a>
+      <nav aria-label="Main">
+        <a href="../index.html#extensions">Extensions</a>
+        <a href="../index.html#pricing">Pricing</a>
+        <a href="../index.html#support">Support</a>
       </nav>
     </div>
   </header>
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / TabVault</nav>
+      <article class="panel solo tabvault" style="--c:#1e40af">
+        <div class="panel-text">
+          <p class="name"><img src="../img/icon-tabvault.png" alt="" width="40" height="40">TabVault</p>
+          <h1>Save your tabs. Close them. Get them back.</h1>
+          <p>Keep a whole window as a session and reopen it when you need it, pinned tabs included.</p>
+          <div class="actions"><a class="btn primary" href="https://chromewebstore.google.com/detail/tabvault-local-tab-sessio/lkjcldifhkajchbameommkmdcmmhpnmk">Add TabVault to Chrome</a></div>
+          <p class="terms">Free for 5 sessions. Pro is $9 once. No account.</p>
+        </div>
+        <div class="panel-shot"><img src="../img/tabvault.webp" width="410" height="628" alt="The TabVault popup with buttons to save tabs, close duplicates and copy Markdown, above two saved sessions"></div>
+      </article>
+    </div>
 
-  <main class="container">
-    <div class="breadcrumb"><a href="../index.html">Home</a> / TabVault</div>
-    <article class="doc-card">
-      <span class="pill">Chrome Extension · Free / Pro $9 One-Time</span>
-      <h1>TabVault — Local Tab Session Manager &amp; Backup</h1>
-      <p class="lead">
-        Save, search, restore, and deduplicate your Chrome tabs locally — without accounts, cloud sync, or recurring subscriptions.
-      </p>
+    <section class="container block split">
+      <h2>What it does</h2>
+      <dl>
+        <div><dt>Save the window in one click</dt><dd>Choose “Save &amp; close” to clear the window at the same time.</dd></div>
+        <div><dt>Search saved tabs</dt><dd>Find a tab by session name, title or address.</dd></div>
+        <div><dt>Close exact duplicates</dt><dd>Active, pinned and different <code>#hash</code> tabs are left alone.</dd></div>
+        <div><dt>Copy as Markdown</dt><dd>Turn your open tabs into a list you can paste into notes.</dd></div>
+      </dl>
+    </section>
 
-      <div class="card-actions" style="margin-top:0; margin-bottom:24px; border-top:0; padding-top:0;">
-        <a class="btn primary" href="https://chromewebstore.google.com/detail/tabvault-local-tab-sessio/lkjcldifhkajchbameommkmdcmmhpnmk" target="_blank" rel="noopener noreferrer">Install from Chrome Web Store</a>
-        <a class="btn" href="privacy.html">Privacy Policy</a>
+    <section class="container block split">
+      <h2>Free and Pro</h2>
+      <div class="plans">
+        <div><h3>Free</h3><ul><li>Up to 5 saved sessions</li><li>Search and restore</li><li>Duplicate cleaner</li><li>Copy as Markdown</li></ul></div>
+        <div><h3>Pro, $9 once</h3><p class="muted">Everything in Free, plus:</p><ul><li>Unlimited sessions</li><li>Automatic snapshots every hour or day, last 20 kept</li><li>Export and import as JSON, export as HTML</li></ul></div>
       </div>
+    </section>
 
-      <h2>Key Features</h2>
-      <ul class="feature-list">
-        <li><strong>1-Click Save &amp; Restore:</strong> Save all tabs in the current window (or Save &amp; Close to free memory) and reopen them anytime in a new window with pinned tabs preserved.</li>
-        <li><strong>Instant Search:</strong> Filter saved sessions and tabs by session name, tab title, or URL.</li>
-        <li><strong>Exact Duplicate Cleaner:</strong> Close exact-URL duplicates in one click while keeping active, pinned, and distinct <code>#hash</code> tabs safe.</li>
-        <li><strong>Copy as Markdown:</strong> Export open tabs as a clean Markdown bullet list.</li>
-        <li><strong>100% Local &amp; Minimal Permissions:</strong> Uses only <code>tabs</code>, <code>storage</code>, and <code>alarms</code>.</li>
-      </ul>
-
-      <h2>Free vs. Pro</h2>
-      <ul>
-        <li><strong>Free:</strong> Up to 5 saved sessions, unlimited search, restore, duplicate tab cleaner, and Markdown copy.</li>
-        <li><strong>Pro ($9 one-time, no subscription):</strong> Unlimited saved sessions, automatic hourly/daily local snapshots (up to 20 rolling backups), and full JSON/HTML backup export &amp; import.</li>
-      </ul>
-
-      <h2>Notes &amp; Limitations</h2>
-      <ul>
-        <li>Saves standard web pages (<code>http://</code> and <code>https://</code>) only; <code>chrome://</code> and local <code>file://</code> tabs are not saved and are never closed by Save &amp; Close.</li>
-        <li>All sessions remain strictly in Chrome&rsquo;s local storage on your device.</li>
-      </ul>
-
-      <div class="card-actions" style="margin-top:24px;">
-        <a class="btn primary" href="https://chromewebstore.google.com/detail/tabvault-local-tab-sessio/lkjcldifhkajchbameommkmdcmmhpnmk" target="_blank" rel="noopener noreferrer">Install from Chrome Web Store</a>
-        <a class="btn" href="privacy.html">Read TabVault Privacy Policy</a>
-        <a class="btn" href="../index.html">All Extensions</a>
+    <section class="container block split">
+      <h2>Good to know</h2>
+      <div><ul><li>It saves <code>http</code> and <code>https</code> pages only. Chrome’s own pages and local files are not saved, and “Save &amp; close” never closes them.</li><li>Sessions are kept in Chrome’s storage on this computer. There is no sync.</li></ul>
+        <p><a href="privacy.html">TabVault privacy policy</a></p>
+        <div class="actions"><a class="btn primary" href="https://chromewebstore.google.com/detail/tabvault-local-tab-sessio/lkjcldifhkajchbameommkmdcmmhpnmk">Add TabVault to Chrome</a></div>
       </div>
-    </article>
+    </section>
   </main>
-
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>TabVault · Local-First Chrome Extensions</div>
-      <div><a href="privacy.html">Privacy Policy</a> &middot; <a href="../index.html">Home</a></div>
+    <div class="container">
+      <p>Local-First Extensions. No accounts, no tracking.</p>
+      <nav aria-label="Footer">
+        <a href="../markstay/index.html">MarkStay</a>
+        <a href="../tabvault/index.html">TabVault</a>
+        <a href="../bindtabs/index.html">BindTabs</a>
+        <a href="../duskpdf/index.html">DuskPDF</a>
+        <a href="../typestash/index.html">TypeStash</a>
+        <a href="../stylepeek/index.html">StylePeek</a>
+        <a href="../privacy.html">Privacy policies</a>
+      </nav>
     </div>
   </footer>
 </body>
